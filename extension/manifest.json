@@ -1,0 +1,40 @@
+
+{
+  "manifest_version": 3,
+  "name": "Google Drive Auto Downloader",
+  "version": "1.0.0",
+  "description": "Automatically sync and download files from Google Drive folders to your local machine.",
+  "permissions": [
+    "storage",
+    "identity",
+    "downloads",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://www.googleapis.com/*",
+    "http://localhost:3001/*"
+  ],
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/drive.readonly"
+    ]
+  },
+  
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Google Drive Auto Downloader"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  }
+}

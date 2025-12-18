@@ -1,0 +1,95 @@
+[2025-12-15 20:29:18] 📥 Downloading: Routine so far
+[2025-12-15 20:29:20] ✅ Downloaded: Routine so far (57244 bytes)
+[2025-12-15 20:29:20] 📥 Downloading: MATH 241/2 ODE PDE Raishinghania.pdf
+[2025-12-15 20:29:42] ✅ Downloaded: MATH 241/2 ODE PDE Raishinghania.pdf (22101545 bytes)
+[2025-12-15 20:29:42] 📥 Downloading: MATH 241/MATH VECTOR Analysis/VEC1.pdf
+[2025-12-15 20:29:46] ✅ Downloaded: MATH 241/MATH VECTOR Analysis/VEC1.pdf (346374 bytes)
+[2025-12-15 20:29:46] 📥 Downloading: MATH 241/MATH VECTOR Analysis/VEC4.pdf
+[2025-12-15 20:29:50] ✅ Downloaded: MATH 241/MATH VECTOR Analysis/VEC4.pdf (362643 bytes)
+[2025-12-15 20:29:50] 📥 Downloading: MATH 241/MATH VECTOR Analysis/VEC3.pdf
+[2025-12-15 20:29:56] ✅ Downloaded: MATH 241/MATH VECTOR Analysis/VEC3.pdf (606603 bytes)
+[2025-12-15 20:29:56] 📥 Downloading: MATH 241/MATH VECTOR Analysis/VEC2.pdf
+[2025-12-15 20:30:00] ✅ Downloaded: MATH 241/MATH VECTOR Analysis/VEC2.pdf (475815 bytes)
+[2025-12-15 20:30:00] 📥 Downloading: EEE 263/Tanvir Sir Slides/lec 6.pdf
+[2025-12-15 20:30:04] ✅ Downloaded: EEE 263/Tanvir Sir Slides/lec 6.pdf (563139 bytes)
+[2025-12-15 20:30:04] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 1.pdf
+[2025-12-15 20:30:07] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 1.pdf (852948 bytes)
+[2025-12-15 20:30:07] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 2.pdf
+[2025-12-15 20:30:11] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 2.pdf (880899 bytes)
+[2025-12-15 20:30:11] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 3.pdf
+[2025-12-15 20:30:14] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 3.pdf (790417 bytes)
+[2025-12-15 20:30:14] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 5.0.pdf
+[2025-12-15 20:30:17] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 5.0.pdf (188168 bytes)
+[2025-12-15 20:30:17] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 5.2.pdf
+[2025-12-15 20:30:21] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 5.2.pdf (322567 bytes)
+[2025-12-15 20:30:21] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 5.1.pdf
+[2025-12-15 20:30:24] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 5.1.pdf (313391 bytes)
+[2025-12-15 20:30:24] 📥 Downloading: EEE 263/Tanvir Sir Slides/Lec 4.pdf
+[2025-12-15 20:30:28] ✅ Downloaded: EEE 263/Tanvir Sir Slides/Lec 4.pdf (753662 bytes)
+[2025-12-15 20:30:28] 📥 Downloading: EEE 264/EEE264-LabSheet.pdf
+[2025-12-15 20:30:31] ✅ Downloaded: EEE 264/EEE264-LabSheet.pdf (660398 bytes)
+[2025-12-15 20:30:31] 📥 Downloading: CSE 216/Oracle-SQL-PL-SQL - Last_update.pdf
+[2025-12-15 20:30:34] ✅ Downloaded: CSE 216/Oracle-SQL-PL-SQL - Last_update.pdf (1125098 bytes)
+[2025-12-15 20:30:34] 📥 Downloading: CSE 215/Tanzima Maam/Lecture 4_TH.pdf
+[2025-12-15 20:30:45] ✅ Downloaded: CSE 215/Tanzima Maam/Lecture 4_TH.pdf (1396169 bytes)
+[2025-12-15 20:30:45] 📥 Downloading: CSE 215/Tanzima Maam/Lecture 3_TH.pdf
+[2025-12-15 20:30:50] ✅ Downloaded: CSE 215/Tanzima Maam/Lecture 3_TH.pdf (2426937 bytes)
+[2025-12-15 20:30:50] 📥 Downloading: CSE 215/Tanzima Maam/Lecture 2_TH7 7.12.pdf
+[2025-12-15 20:30:54] ✅ Downloaded: CSE 215/Tanzima Maam/Lecture 2_TH7 7.12.pdf (2303218 bytes)
+[2025-12-15 20:30:54] 📥 Downloading: CSE 215/Tanzima Maam/Introduction_Tanzima.pdf
+[2025-12-15 20:30:58] ✅ Downloaded: CSE 215/Tanzima Maam/Introduction_Tanzima.pdf (899627 bytes)
+[2025-12-15 20:30:58] 📥 Downloading: CSE 208/Offline 1.pdf
+[2025-12-15 20:31:00] ✅ Downloaded: CSE 208/Offline 1.pdf (181540 bytes)
+[2025-12-15 20:31:00] 📥 Downloading: CSE 207/Rumi Sir/Lec 4 - MST.pdf
+[2025-12-15 20:31:05] ✅ Downloaded: CSE 207/Rumi Sir/Lec 4 - MST.pdf (6190041 bytes)
+[2025-12-15 20:31:05] 📥 Downloading: CSE 207/Rumi Sir/Practice/CSE207-Practice1.pdf
+[2025-12-15 20:31:08] ✅ Downloaded: CSE 207/Rumi Sir/Practice/CSE207-Practice1.pdf (24240 bytes)
+[2025-12-15 20:31:08] 📥 Downloading: CSE 207/Rumi Sir/Lec 3 - APSP.pdf
+[2025-12-15 20:31:11] ✅ Downloaded: CSE 207/Rumi Sir/Lec 3 - APSP.pdf (1133311 bytes)
+[2025-12-15 20:31:11] 📥 Downloading: CSE 207/Rumi Sir/Lec 2 - SSSP algorithms.pdf
+[2025-12-15 20:31:18] ✅ Downloaded: CSE 207/Rumi Sir/Lec 2 - SSSP algorithms.pdf (3341580 bytes)
+[2025-12-15 20:31:18] 📥 Downloading: CSE 207/Rumi Sir/Lec 1 - BFS-DFS.pdf
+[2025-12-15 20:31:27] ✅ Downloaded: CSE 207/Rumi Sir/Lec 1 - BFS-DFS.pdf (4796798 bytes)
+[2025-12-15 20:31:27] 📥 Downloading: CSE 206/Copy of IC Handbook.pdf
+[2025-12-15 20:31:37] ✅ Downloaded: CSE 206/Copy of IC Handbook.pdf (8017225 bytes)
+[2025-12-15 20:31:37] 📥 Downloading: CSE 206/Exp2.pdf
+[2025-12-15 20:31:40] ✅ Downloaded: CSE 206/Exp2.pdf (523189 bytes)
+[2025-12-15 20:31:40] 📥 Downloading: CSE 206/Exp1.pdf
+[2025-12-15 20:31:44] ✅ Downloaded: CSE 206/Exp1.pdf (673035 bytes)
+[2025-12-15 20:31:44] 📥 Downloading: CSE 205/design-by-morris-mano-5th-edition.pdf
+[2025-12-15 20:32:02] ✅ Downloaded: CSE 205/design-by-morris-mano-5th-edition.pdf (4163006 bytes)
+[2025-12-15 20:32:02] 📥 Downloading: CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf
+[2025-12-15 20:32:09] ✅ Downloaded: CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf (13940396 bytes)
+[2025-12-15 20:32:09] 📥 Downloading: CSE 205/CSE 205 Monir Sir/Course outline.docx
+[2025-12-15 20:32:12] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/Course outline.docx (68021 bytes)
+[2025-12-15 20:32:12] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter1.pptx
+[2025-12-15 20:32:18] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter1.pptx (2159364 bytes)
+[2025-12-15 20:32:18] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter4.pptx
+[2025-12-15 20:32:30] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter4.pptx (2305228 bytes)
+[2025-12-15 20:32:30] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter3.pptx
+[2025-12-15 20:32:36] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter3.pptx (2956801 bytes)
+[2025-12-15 20:32:36] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter2.pptx
+[2025-12-15 20:32:41] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter2.pptx (1488101 bytes)
+[2025-12-15 20:32:41] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter6.pptx
+[2025-12-15 20:32:46] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter6.pptx (2864393 bytes)
+[2025-12-15 20:32:46] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter9.pptx
+[2025-12-15 20:32:56] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter9.pptx (2820115 bytes)
+[2025-12-15 20:32:56] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE 205_chapter5.pptx
+[2025-12-15 20:33:08] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE 205_chapter5.pptx (3246895 bytes)
+[2025-12-15 20:33:08] 📥 Downloading: CSE 205/CSE 205 Monir Sir/CSE205_PLA_design_chapter7.pptx
+[2025-12-15 20:33:12] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/CSE205_PLA_design_chapter7.pptx (312387 bytes)
+[2025-12-15 20:33:12] 📥 Downloading: CSE 205/CSE 205 Monir Sir/Syllabus_2ndHalf.pdf
+[2025-12-15 20:33:14] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/Syllabus_2ndHalf.pdf (98377 bytes)
+[2025-12-15 20:33:14] 📥 Downloading: CSE 205/CSE 205 Monir Sir/Syllabus_1stHalf.pdf
+[2025-12-15 20:33:17] ✅ Downloaded: CSE 205/CSE 205 Monir Sir/Syllabus_1stHalf.pdf (171482 bytes)
+[2025-12-15 20:34:10] ⏭️ Skipped (up to date): CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf
+[2025-12-15 20:34:36] 📥 Downloading: CSE 216/DBMS One Shot- Day 1.mkv
+[2025-12-15 20:34:39] ⏭️ Skipped by user: CSE 216/DBMS One Shot- Day 1.mkv
+[2025-12-15 20:34:40] 📥 Downloading: CSE 216/DBMS Half Shot - Day 2.mkv
+[2025-12-15 20:34:42] ⏭️ Skipped by user: CSE 216/DBMS Half Shot - Day 2.mkv
+[2025-12-15 20:34:42] ⏭️ Skipped (up to date): CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf
+[2025-12-15 20:35:19] ⏭️ Skipped (up to date): CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf
+[2025-12-15 20:40:27] 📥 Re-downloading (file was deleted): CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf
+[2025-12-15 20:40:34] ✅ Downloaded: CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf (13940396 bytes)
+[2025-12-15 20:41:07] 📥 Downloading: CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf
+[2025-12-15 20:41:17] ✅ Downloaded: CSE 205/Digital Logic And Computer Design By M. Morris Mano (2nd Edition).pdf (13940396 bytes)

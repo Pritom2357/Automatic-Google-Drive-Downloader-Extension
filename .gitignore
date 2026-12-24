@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+__pycache__/
+
+# created while the helper runs
+backend/python/sync_*.json
+backend/python/sync_log.txt
